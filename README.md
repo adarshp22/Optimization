@@ -4,8 +4,8 @@
 
 This project presents a comprehensive simulation study on **Ethyl Benzene (EB) production optimization** using Aspen Plus software. The work encompasses static optimization for minimum Total Annualized Cost (TAC) and dynamic process control analysis for an industrial-scale ethyl benzene production plant.
 
-**Student:** Aadityaamlan Panda  
-**Roll Number:** 220007  
+**Student:** Adarsh Pal 
+**Roll Number:** 220054  
 **Course:** CHE352 - Simulation Lab  
 
 ***
@@ -194,3 +194,4 @@ The ethyl benzene production process consists of:
 ***
 
 *This project demonstrates comprehensive process systems engineering, combining steady-state optimization, dynamic control, and economic analysis for industrial ethyl benzene production.*
+
